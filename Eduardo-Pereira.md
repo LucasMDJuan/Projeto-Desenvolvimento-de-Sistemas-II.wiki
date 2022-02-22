@@ -1,0 +1,2 @@
+Meu nome é Eduardo Pereira Nascimento, tenho 19 anos e sou de Osasco.
+Cursei ensino médio técnico de desenvolvimentos de sistemas na FITO, atualmente trabalho como desenvolvedor JavaWeb há 3 meses na empresa MarketData. Ja realizei projetos particulares e de escola em programação mobile como Angular e Ionic.
