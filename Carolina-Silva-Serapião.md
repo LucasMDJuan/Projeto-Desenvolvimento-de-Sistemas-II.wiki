@@ -1,0 +1,2 @@
+Me chamo Carolina Silva Serapião, estou atualmente no terceiro semestre de Sistemas de Informação na Universidade Presbiteriana Mackenzie. 
+Sou estagiária na empresa TDS Informática desde setembro de 2021. Trabalho dando suporte a correspondentes bancário do Bradesco, Itaú e Santander. 
