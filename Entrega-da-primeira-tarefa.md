@@ -14,4 +14,4 @@ Usamos de base alguns diagramas relacionados à Sistemas de Locação.
 
 
 ## Diagrama de classe:
-![](https://media.discordapp.net/attachments/302865795220897796/953018573209616414/unknown.png?width=1107&height=676)
+![image](https://user-images.githubusercontent.com/94621931/158279221-9e0e06a5-800e-49cc-91b3-063c4ada30ee.png)
