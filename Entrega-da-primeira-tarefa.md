@@ -5,8 +5,7 @@ Usamos de base alguns diagramas relacionados à Sistemas de Locação.
 
 
 ## Diagrama de Atividades
-![](https://media.discordapp.net/attachments/945465708425404548/951628704583393300/unknown.png)
-
+![](https://cdn.discordapp.com/attachments/302865795220897796/953073065296793650/unknown.png)
 
 
 
