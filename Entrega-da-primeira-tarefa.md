@@ -1,5 +1,5 @@
 ## MODELO DE NEGÓCIO ESCOLHIDO:
-## Usamos de base alguns diagramas relacionados à Sistemas de Locação.
+Usamos de base alguns diagramas relacionados à Sistemas de Locação.
 
 
 
