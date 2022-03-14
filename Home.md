@@ -6,7 +6,7 @@ Universidade Presbiteriana Mackenzie
 
 
 
-# **_Definição de tema:     Aluguel de chuteiras._**
+# **_Definição de tema:     Aluguel de quadras e artífices esportivos!_**
 
 Contextualizando...
 
