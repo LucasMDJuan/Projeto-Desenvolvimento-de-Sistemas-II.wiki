@@ -1,6 +1,6 @@
 Projeto referente a Disciplina de Desenvolvimento de Sistemas II.
-Professora: Ana Cláudia
-3º Semestre 
+Professora: Ana Claudia Rossi
+Sistemas de Informação - 3º Semestre 
 Universidade Presbiteriana Mackenzie
 
 
@@ -8,9 +8,7 @@ Universidade Presbiteriana Mackenzie
 
 # **_Definição de tema:     Aluguel de chuteiras._**
 
-Nome da empresa para exemplo: LoChute
-
-Caso de uso do produto:
+Contextualizando...
 
 Somos uma empresa, destinada ao público que casualmente pratica esportes em lugares particulares. 
 Em São Paulo, esses locais são muito comuns, desde Beach Tennis até quadras de futsal e futebol. Graças a boa estrutura e preços acessíveis, essas quadras ganham muito público todos os dias da semana.
