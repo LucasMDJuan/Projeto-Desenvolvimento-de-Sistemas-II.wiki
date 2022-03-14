@@ -6,6 +6,15 @@ Universidade Presbiteriana Mackenzie
 
 
 
-Definição de tema:     _Aluguel de chuteiras._
+# **_Definição de tema:     Aluguel de chuteiras._**
 
-O fornecedor alugará chuteiras para o cliente final, que procura o serviço para jogar futebol eventualmente; logo, não vê a necessidade de investir dinheiro para comprar uma chuteira profissional. A ideia é reverter esse problema, e fornecer custos acessíveis para este produto.
+Nome da empresa para exemplo: LoChute
+
+Caso de uso do produto:
+
+Somos uma empresa, destinada ao público que casualmente pratica esportes em lugares particulares. 
+Em São Paulo, esses locais são muito comuns, desde Beach Tennis até quadras de futsal e futebol. Graças a boa estrutura e preços acessíveis, essas quadras ganham muito público todos os dias da semana.
+Nosso produto é inserido dentro dessas quadras particulares, através de Vitrines com o nosso logo, e com um sistema automático para a locação de chuteiras.
+
+MODELO DE NEGÓCIO ESCOLHIDO:
+Usamos de base alguns diagramas relacionados à Sistemas de Locação.
