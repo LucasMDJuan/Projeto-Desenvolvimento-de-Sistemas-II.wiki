@@ -14,5 +14,5 @@ Caso de uso do produto:
 
 Somos uma empresa, destinada ao público que casualmente pratica esportes em lugares particulares. 
 Em São Paulo, esses locais são muito comuns, desde Beach Tennis até quadras de futsal e futebol. Graças a boa estrutura e preços acessíveis, essas quadras ganham muito público todos os dias da semana.
-Nosso produto é inserido dentro dessas quadras particulares, através de Vitrines com o nosso logo, e com um sistema automático para a locação de chuteiras.
+Nosso produto é inserido dentro dessas quadras particulares, assim, quando o locador for reservar a quadra, é mostrado como opção a reserva de chuteiras para ele e para seus companheiros. Essas chuteiras serão entregues por um funcionário da Quadra. Ao fim do horário estipulado na Quadra, as chuteiras também são devolvidas.
 
