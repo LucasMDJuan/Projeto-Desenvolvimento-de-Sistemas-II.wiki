@@ -4,7 +4,7 @@ Sistemas de Informação - 3º Semestre
 Universidade Presbiteriana Mackenzie
 
 
-# QuadrAlugue
+# Rent Fun
 
 # **_Definição de tema:     Aluguel de quadras!_**
 
