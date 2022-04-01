@@ -1,1 +1,8 @@
-[Caso de Uso Alugar Quadra.drawio (2).pdf](https://github.com/LucasMDJuan/Projeto-Desenvolvimento-de-Sistemas-II/files/8394009/Caso.de.Uso.Alugar.Quadra.drawio.2.pdf)
+[Especificação de Caso de Uso I.pdf](https://github.com/LucasMDJuan/Projeto-Desenvolvimento-de-Sistemas-II/files/8394013/Especificacao.de.Caso.de.Uso.I.pdf)
+
+[Especificação de Caso de Uso II.pdf](https://github.com/LucasMDJuan/Projeto-Desenvolvimento-de-Sistemas-II/files/8394014/Especificacao.de.Caso.de.Uso.II.pdf)
+
+[Especificação de Caso de Uso III.pdf](https://github.com/LucasMDJuan/Projeto-Desenvolvimento-de-Sistemas-II/files/8394015/Especificacao.de.Caso.de.Uso.III.pdf)
+
+[Caso.de.Uso.Aluguel.Quadras.pdf](https://github.com/LucasMDJuan/Projeto-Desenvolvimento-de-Sistemas-II/files/8394020/Caso.de.Uso.Aluguel.Quadras.pdf)
+
