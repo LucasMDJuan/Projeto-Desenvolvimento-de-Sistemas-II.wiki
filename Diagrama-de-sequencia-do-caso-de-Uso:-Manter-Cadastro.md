@@ -7,3 +7,22 @@
 
 ![Sequencia](https://user-images.githubusercontent.com/64917167/166121625-e33fe35f-ab0f-47a1-8aa2-ef84ca0fc04c.svg)
 
+## Protótipo
+Login
+![image](https://user-images.githubusercontent.com/64917167/166121839-66eda646-da6a-429a-85ea-6e0cf5e0a6ff.png)
+![image](https://user-images.githubusercontent.com/64917167/166121916-085b791f-b057-4514-b015-e456e070bbc8.png)
+
+## Home
+![image](https://user-images.githubusercontent.com/64917167/166121872-97a17aca-060c-4df4-9ecf-87b7bf4acc03.png)
+![image](https://user-images.githubusercontent.com/64917167/166121932-8657b066-b1e6-4a4a-bc72-420a6b11ce00.png)
+
+## Editar Perfil
+![image](https://user-images.githubusercontent.com/64917167/166121881-8ab8d6d4-26a3-4555-910a-12352a04de4e.png)
+![image](https://user-images.githubusercontent.com/64917167/166121940-659c4c2c-36de-484f-b3bd-eab013f0c913.png)
+CPF/CNPJ Inválido
+![image](https://user-images.githubusercontent.com/64917167/166121963-d8e3ab27-cf94-4ad1-a9a7-d82bea57cbc4.png)
+
+![image](https://user-images.githubusercontent.com/64917167/166121951-4983e566-22fb-4e45-a264-f4299f963919.png)
+
+
+
