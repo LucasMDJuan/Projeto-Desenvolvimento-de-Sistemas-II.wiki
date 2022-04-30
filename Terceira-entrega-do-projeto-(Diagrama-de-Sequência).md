@@ -7,3 +7,18 @@ Diagrama de Caso de Uso com correções:
 
 
 
+
+
+
+
+
+
+Diagrama de Sequência (Padrão MVC) - Lucas Juan
+Caso de Uso: Solicitar Reserva
+
+Diagrama de Padrão MVC:
+![image](https://user-images.githubusercontent.com/94621931/166085121-38f755bc-bb1b-4ac5-b100-a87edeedd80f.png)
+
+
+
+Diagrama de Sequência baseado no padrão MVC acima:
