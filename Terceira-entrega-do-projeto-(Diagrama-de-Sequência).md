@@ -13,12 +13,15 @@ Diagrama de Caso de Uso com correções:
 
 
 
-Diagrama de Sequência (Padrão MVC) - Lucas Juan
-Caso de Uso: Solicitar Reserva
+# **Diagrama de Sequência (Padrão MVC) - Lucas Juan**
+Caso de Uso: **Solicitar Reserva**
+
 
 Diagrama de Padrão MVC:
-![image](https://user-images.githubusercontent.com/94621931/166085121-38f755bc-bb1b-4ac5-b100-a87edeedd80f.png)
+![Untitled Diagram](https://user-images.githubusercontent.com/94621931/166086157-a8374419-c245-4f27-9a54-743ac715f71f.jpg)
 
 
 
 Diagrama de Sequência baseado no padrão MVC acima:
+![Diagrama Seq ](https://user-images.githubusercontent.com/94621931/166086133-32d14d8a-34b6-4b34-a72e-01818384a24a.jpg)
+
