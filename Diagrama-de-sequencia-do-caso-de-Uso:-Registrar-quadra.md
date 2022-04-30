@@ -1,5 +1,6 @@
 ## ### Terceira entrega
 ## ### Caso de Uso: Registrar Quadra 
+## Realizado por Eduardo Pereira Nascimento
 
 ![image](https://user-images.githubusercontent.com/64917167/166093469-e213311d-65a2-4167-ba69-aabe7ff34692.png)
 
