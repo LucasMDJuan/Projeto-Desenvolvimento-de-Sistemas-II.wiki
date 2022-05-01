@@ -1,3 +1,5 @@
+## Editor: Lucas Juan
+
 Diagrama de Caso de Uso:
 ![image](https://user-images.githubusercontent.com/94621931/166126856-671a676e-d08f-4338-900c-15577e788b17.png)
 
