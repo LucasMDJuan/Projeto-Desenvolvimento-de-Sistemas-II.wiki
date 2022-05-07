@@ -8,6 +8,7 @@
 
 ![image](https://user-images.githubusercontent.com/64917167/166093491-e7ccc035-70aa-43d2-873a-ec21bb747038.png)
 
+### Diagrama de Sequencia
 ![diagrama_de_sequencia](https://user-images.githubusercontent.com/64917167/167272271-26645a3a-1c28-4c14-94dd-e8b605ede7d1.svg)
 
 # ### Protótipo
