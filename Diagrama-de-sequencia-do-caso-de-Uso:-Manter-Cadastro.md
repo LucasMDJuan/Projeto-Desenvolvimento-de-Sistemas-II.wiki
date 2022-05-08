@@ -3,6 +3,12 @@
 
 ![image](https://user-images.githubusercontent.com/64917167/166093469-e213311d-65a2-4167-ba69-aabe7ff34692.png)
 
+## Especificação de caso de uso:
+
+Fluxo Principal
+![fluxo principal](https://user-images.githubusercontent.com/90733892/167319007-49aec272-b0fe-4c6b-a3ca-ed1559a1ccc1.png)
+
+
 **ver especificação 3**
 
 ![Sequencia](https://user-images.githubusercontent.com/64917167/166121625-e33fe35f-ab0f-47a1-8aa2-ef84ca0fc04c.svg)
