@@ -6,6 +6,8 @@
 ## Especificação de caso de uso:
 
 Fluxo Principal
+
+
 ![fluxo principal](https://user-images.githubusercontent.com/90733892/167319007-49aec272-b0fe-4c6b-a3ca-ed1559a1ccc1.png)
 
 
