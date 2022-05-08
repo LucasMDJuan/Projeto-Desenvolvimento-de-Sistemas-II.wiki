@@ -5,13 +5,13 @@
 
 ## Especificação de caso de uso:
 
-Fluxo Principal
+**Fluxo Principal**
 
 
 ![fluxo principal](https://user-images.githubusercontent.com/90733892/167319007-49aec272-b0fe-4c6b-a3ca-ed1559a1ccc1.png)
 
 
-**ver especificação 3**
+**Diagrama de sequência:**
 
 ![Sequencia](https://user-images.githubusercontent.com/64917167/166121625-e33fe35f-ab0f-47a1-8aa2-ef84ca0fc04c.svg)
 
