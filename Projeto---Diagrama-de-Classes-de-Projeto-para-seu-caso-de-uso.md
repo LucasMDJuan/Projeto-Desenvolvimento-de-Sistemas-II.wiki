@@ -7,6 +7,8 @@
 ### Especificação de caso de uso ||
 
 ![image](https://user-images.githubusercontent.com/64917167/166093491-e7ccc035-70aa-43d2-873a-ec21bb747038.png)
+[Especificacao.de.Caso.de.Uso.II.pdf](https://github.com/LucasMDJuan/Projeto-Desenvolvimento-de-Sistemas-II/files/8648813/Especificacao.de.Caso.de.Uso.II.pdf)
+
 
 ### Diagrama de Sequencia
 ![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/64917167/167340192-ec49e21a-6947-41ae-8276-ef49d3f5934d.svg)
