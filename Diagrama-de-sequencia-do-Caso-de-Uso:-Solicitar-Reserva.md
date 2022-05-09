@@ -16,3 +16,8 @@ Diagrama de Caso de Uso:
 ![image](https://user-images.githubusercontent.com/64917167/166122056-b64fc47d-cdf6-4574-a9eb-aabfc8924e9e.png)
 
 
+
+Diagrama de Classes de Projeto para seu caso de uso:
+
+![image](https://user-images.githubusercontent.com/94621931/167450920-e1a56b14-e77f-46f9-9e2e-d4653efab01c.png)
+
