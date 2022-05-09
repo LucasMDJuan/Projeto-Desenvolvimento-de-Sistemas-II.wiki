@@ -7,8 +7,7 @@ Diagrama de Caso de Uso:
 ![image](https://user-images.githubusercontent.com/94621931/166126842-c4708356-31af-430f-87bd-f12ab9fffd64.png)
 
 
-![image](https://user-images.githubusercontent.com/94621931/166126859-dbc45738-a589-4529-8f3c-287f8d29d3a3.png)
-
+![image](https://user-images.githubusercontent.com/94621931/167444736-a0a7cdab-710e-4105-a558-76b1c7ecd1fc.png)
 
 # **Protótipo**
 ![image](https://user-images.githubusercontent.com/64917167/166122026-6438ade2-d3e9-433c-a311-bd3c29d3e717.png)
