@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/64917167/166093491-e7ccc035-70aa-43d2-873a-ec21bb747038.png)
 
 ### Diagrama de Sequencia
-![diagrama_de_sequencia](https://user-images.githubusercontent.com/64917167/167272271-26645a3a-1c28-4c14-94dd-e8b605ede7d1.svg)
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/64917167/167337128-4453b4d2-1ec0-4a24-8938-e53d1f2ba24c.svg)
 
 # ### Protótipo
 ## ### Login
