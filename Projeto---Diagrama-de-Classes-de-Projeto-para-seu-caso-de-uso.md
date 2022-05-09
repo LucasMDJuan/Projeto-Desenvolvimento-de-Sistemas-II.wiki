@@ -9,7 +9,8 @@
 ![image](https://user-images.githubusercontent.com/64917167/166093491-e7ccc035-70aa-43d2-873a-ec21bb747038.png)
 
 ### Diagrama de Sequencia
-![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/64917167/167337128-4453b4d2-1ec0-4a24-8938-e53d1f2ba24c.svg)
+![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/64917167/167340192-ec49e21a-6947-41ae-8276-ef49d3f5934d.svg)
+
 
 ### Diagrama de Classe de Projeto: Adicionar Quadra
 ![image](https://user-images.githubusercontent.com/64917167/167339928-d88be257-7663-417d-b6d7-bbfe7b434b61.png)
