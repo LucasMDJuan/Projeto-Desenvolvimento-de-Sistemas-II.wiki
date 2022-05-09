@@ -11,9 +11,11 @@
 ![fluxo principal](https://user-images.githubusercontent.com/90733892/167319007-49aec272-b0fe-4c6b-a3ca-ed1559a1ccc1.png)
 
 
+
 **Diagrama de sequência:**
 
-![Sequencia](https://user-images.githubusercontent.com/64917167/166121625-e33fe35f-ab0f-47a1-8aa2-ef84ca0fc04c.svg)
+![sequencia](https://user-images.githubusercontent.com/90733892/167323420-c800cf0b-9dad-4da1-91db-c0268de189d8.jpg)
+
 
 ## Protótipo
 Login
