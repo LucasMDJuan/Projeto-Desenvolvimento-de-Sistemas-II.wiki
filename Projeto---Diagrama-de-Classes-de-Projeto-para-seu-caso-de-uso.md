@@ -12,8 +12,7 @@
 ![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/64917167/167337128-4453b4d2-1ec0-4a24-8938-e53d1f2ba24c.svg)
 
 ### Diagrama de Classe de Projeto: Adicionar Quadra
-![image](https://user-images.githubusercontent.com/64917167/167337972-4183a5c8-fd3d-4618-a245-af7227ddf5ac.png)
-
+![image](https://user-images.githubusercontent.com/64917167/167339928-d88be257-7663-417d-b6d7-bbfe7b434b61.png)
 # ### Protótipo
 ## ### Login
 ![image](https://user-images.githubusercontent.com/64917167/166093700-95bdacc1-5acf-45f9-8d2f-0f97cafc027c.png)
