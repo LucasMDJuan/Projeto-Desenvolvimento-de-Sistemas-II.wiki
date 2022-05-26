@@ -17,6 +17,13 @@
 ![sequencia](https://user-images.githubusercontent.com/90733892/167323420-c800cf0b-9dad-4da1-91db-c0268de189d8.jpg)
 
 
+
+**Diagrama de Classe de Projeto: Manter Cadastro**
+
+![manter cdastro](https://user-images.githubusercontent.com/90733892/170393732-0637e430-6678-4563-a57b-014df78bd2b0.png)
+
+
+
 ## Protótipo
 Login
 ![image](https://user-images.githubusercontent.com/64917167/166121839-66eda646-da6a-429a-85ea-6e0cf5e0a6ff.png)
