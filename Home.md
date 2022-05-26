@@ -17,7 +17,6 @@ Os proprietários da Quadra terão acesso à criação de Perfil de Quadra apena
 
 
 ## Guia das entregas individuais
-Especificação - Manter Cadastro - Carolina Serapeao
 
 [Especificação - Manter Cadastro - Carolina Serapeao](https://github.com/LucasMDJuan/Projeto-Desenvolvimento-de-Sistemas-II/wiki/Diagrama-de-sequencia-do-caso-de-Uso:-Manter-Cadastro)
 
