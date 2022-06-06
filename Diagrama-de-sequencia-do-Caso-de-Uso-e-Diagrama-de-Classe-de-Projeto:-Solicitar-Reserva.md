@@ -5,6 +5,7 @@ Diagrama de Caso de Uso:
 
 
 ![image](https://user-images.githubusercontent.com/94621931/166126842-c4708356-31af-430f-87bd-f12ab9fffd64.png)
+![Diagrama Seq ](https://user-images.githubusercontent.com/94621931/172266744-ce01bc23-7567-4e63-91e7-4cebf5678d7b.jpg)
 
 
 ![image](https://user-images.githubusercontent.com/94621931/167444736-a0a7cdab-710e-4105-a558-76b1c7ecd1fc.png)
