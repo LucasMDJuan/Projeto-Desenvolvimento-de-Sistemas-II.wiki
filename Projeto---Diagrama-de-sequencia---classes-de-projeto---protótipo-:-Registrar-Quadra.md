@@ -16,7 +16,7 @@
 
 
 ### Diagrama de Classe de Projeto: Adicionar Quadra
-![image](https://user-images.githubusercontent.com/64917167/167339928-d88be257-7663-417d-b6d7-bbfe7b434b61.png)
+![image](https://user-images.githubusercontent.com/64917167/172243558-2eae1099-623a-4f06-8c27-19daf0cb765b.png)
 # ### Protótipo
 ## ### Login
 ![image](https://user-images.githubusercontent.com/64917167/166093700-95bdacc1-5acf-45f9-8d2f-0f97cafc027c.png)
