@@ -11,7 +11,7 @@
 
 
 ### Diagrama de Sequencia
-![sequencia drawio](https://user-images.githubusercontent.com/64917167/170404688-5bee69f0-8782-486d-b1ab-b8ebdaa641e3.svg)
+![sequencia drawio (1)](https://user-images.githubusercontent.com/64917167/172225609-2f9ad48c-10e3-41a5-9a33-5b3078fd3f8d.svg)
 
 
 
