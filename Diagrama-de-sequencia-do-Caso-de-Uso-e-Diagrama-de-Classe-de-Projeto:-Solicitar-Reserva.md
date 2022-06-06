@@ -27,6 +27,5 @@ Diagrama de Classe de Projeto:
 
 Diagrama de Classes de Projeto para seu caso de uso:
 
-![image](https://user-images.githubusercontent.com/94621931/167450920-e1a56b14-e77f-46f9-9e2e-d4653efab01c.png)
 ![Diagrama de Classe de Projeto (Solicitar Reserva)](https://user-images.githubusercontent.com/94621931/172266591-533f2fce-0a74-40d2-82f5-c377cf696a20.jpg)
 
