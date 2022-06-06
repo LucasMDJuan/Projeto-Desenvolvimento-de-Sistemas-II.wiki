@@ -14,6 +14,7 @@
 ![sequencia drawio (1)](https://user-images.githubusercontent.com/64917167/172225609-2f9ad48c-10e3-41a5-9a33-5b3078fd3f8d.svg)
 ![sequencia drawio](https://user-images.githubusercontent.com/64917167/172265777-9bd828d0-e6c7-444c-82d9-4264c1a16d81.svg)
 
+![sequencia drawio](https://user-images.githubusercontent.com/64917167/172266549-f21bd90a-870a-4f62-b536-fc3d818b0805.svg)
 
 
 ### Diagrama de Classe de Projeto: Adicionar Quadra
